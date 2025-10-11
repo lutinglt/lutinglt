@@ -7,7 +7,3 @@
 Programming is an abstract form of labor. It involves abstracting human work into specific, minute actions or concepts, then expressing them through code. Ultimately, it uses machines to recreate this labor. This cycle of becoming detached from reality yet returns to it is perhaps what fascinates me most about programming.
 
 Programming Languages: `Python` `Rust` `SQL` `TypeScript`
-
-#### Sponsor 赞助
-
-- [Afdian (爱发电)](https://afdian.com/a/luting)
